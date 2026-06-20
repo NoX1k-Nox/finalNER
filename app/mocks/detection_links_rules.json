@@ -1,0 +1,77 @@
+[
+  {
+    "id": 601,
+    "name": "Правило: Работает в",
+    "link_id": 200,
+    "fragment_text": "Тарас Скворцов, финансовый директор Сбербанка",
+    "source_text": "Тарас Скворцов",
+    "target_text": "Сбербанк",
+    "rule_detection_id": 1
+  },
+  {
+    "id": 602,
+    "name": "Правило: Возглавляет",
+    "link_id": 201,
+    "fragment_text": "Глава Газпрома Алексей Миллер",
+    "source_text": "Алексей Миллер",
+    "target_text": "Газпром",
+    "rule_detection_id": 1
+  },
+  {
+    "id": 603,
+    "name": "Правило: Подписала договор с",
+    "link_id": 202,
+    "fragment_text": "Газпром подписал контракт с CNPC",
+    "source_text": "Газпром",
+    "target_text": "CNPC",
+    "rule_detection_id": 1
+  },
+  {
+    "id": 604,
+    "name": "Правило: Расположена в",
+    "link_id": 203,
+    "fragment_text": "Сбербанк со штаб-квартирой в Москве",
+    "source_text": "Сбербанк",
+    "target_text": "Москва",
+    "rule_detection_id": 1
+  },
+  {
+    "id": 605,
+    "name": "Правило: Представляет",
+    "link_id": 204,
+    "fragment_text": "Министр финансов России Антон Силуанов",
+    "source_text": "Антон Силуанов",
+    "target_text": "Россия",
+    "rule_detection_id": 1
+  },
+  {
+    "id": 606,
+    "name": "Правило: Высказывание сделано персоной",
+    "link_id": 210,
+    "fragment_text": "Путин назвал сделку «знаковой»",
+    "source_text": "Высказывание о знаковой сделке",
+    "target_text": "Владимир Путин",
+    "rule_detection_id": 1,
+    "examples": [
+      {"language": "ru", "fragment_text": "Новак подчеркнул важность стабилизации", "source_text": "Высказывание о стабилизации", "target_text": "Александр Новак"},
+      {"language": "en", "fragment_text": "Novak stressed the importance of stabilisation", "source_text": "Statement on stabilisation", "target_text": "Alexander Novak"},
+      {"language": "de", "fragment_text": "Nowak betonte die Bedeutung der Stabilisierung", "source_text": "Aussage zur Stabilisierung", "target_text": "Alexander Nowak"},
+      {"language": "fr", "fragment_text": "Novak a souligné l'importance de la stabilisation", "source_text": "Déclaration sur la stabilisation", "target_text": "Alexandre Novak"}
+    ]
+  },
+  {
+    "id": 607,
+    "name": "Правило: Высказывание о теме",
+    "link_id": 211,
+    "fragment_text": "Заявление касается соглашения ОПЕК+",
+    "source_text": "Высказывание Новака",
+    "target_text": "Соглашение ОПЕК+",
+    "rule_detection_id": 1,
+    "examples": [
+      {"language": "ru", "fragment_text": "Высказывание о соглашении ОПЕК+", "source_text": "Высказывание Новака", "target_text": "Соглашение ОПЕК+"},
+      {"language": "en", "fragment_text": "Statement about the OPEC+ agreement", "source_text": "Novak's statement", "target_text": "OPEC+ agreement"},
+      {"language": "de", "fragment_text": "Aussage zum OPEC+-Abkommen", "source_text": "Nowaks Aussage", "target_text": "OPEC+-Abkommen"},
+      {"language": "es", "fragment_text": "Declaración sobre el acuerdo de la OPEP+", "source_text": "Declaración de Novak", "target_text": "Acuerdo OPEP+"}
+    ]
+  }
+]

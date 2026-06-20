@@ -1,0 +1,17 @@
+
+> finalner-frontend@0.1.0 dev
+> vite
+
+
+  VITE v6.4.2  ready in 189 ms
+
+  ➜  Local:   http://127.0.0.1:5180/
+11:49:18 PM [vite] (client) page reload src/types.ts
+11:49:20 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+11:49:25 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+11:50:11 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+11:50:17 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+11:50:20 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+11:50:24 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+11:50:27 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+8:43:14 AM [vite] (client) hmr update /src/index.css, /src/components/NodeInspector.tsx, /src/components/GraphView.tsx, /src/components/ProcessModal.tsx

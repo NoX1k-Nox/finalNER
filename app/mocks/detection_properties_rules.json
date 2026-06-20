@@ -1,0 +1,113 @@
+[
+  {
+    "id": 701,
+    "name": "Извлечение полного имени",
+    "property_id": 300,
+    "example": "Герман Оскарович Греф",
+    "rule_concept_type_id": 501
+  },
+  {
+    "id": 702,
+    "name": "Извлечение даты рождения",
+    "property_id": 301,
+    "example": "1964-02-08",
+    "rule_concept_type_id": 501
+  },
+  {
+    "id": 703,
+    "name": "Извлечение пола",
+    "property_id": 302,
+    "example": "male",
+    "rule_concept_type_id": 501
+  },
+  {
+    "id": 704,
+    "name": "Извлечение партийной принадлежности",
+    "property_id": 303,
+    "example": "Единая Россия",
+    "rule_concept_type_id": 502
+  },
+  {
+    "id": 705,
+    "name": "Извлечение должности",
+    "property_id": 304,
+    "example": "Финансовый директор",
+    "rule_concept_type_id": 503
+  },
+  {
+    "id": 706,
+    "name": "Извлечение полного юридического наименования",
+    "property_id": 310,
+    "example": "Публичное акционерное общество «Сбербанк России»",
+    "rule_concept_type_id": 504
+  },
+  {
+    "id": 707,
+    "name": "Извлечение года основания",
+    "property_id": 311,
+    "example": "1841",
+    "rule_concept_type_id": 504
+  },
+  {
+    "id": 708,
+    "name": "Извлечение размера активов",
+    "property_id": 312,
+    "example": "50000000000000",
+    "rule_concept_type_id": 505
+  },
+  {
+    "id": 709,
+    "name": "Извлечение типа локации",
+    "property_id": 320,
+    "example": "city",
+    "rule_concept_type_id": 506
+  },
+  {
+    "id": 710,
+    "name": "Извлечение срока действия",
+    "property_id": 330,
+    "example": "30",
+    "rule_concept_type_id": 507
+  },
+  {
+    "id": 711,
+    "name": "Извлечение текста высказывания",
+    "property_id": 400,
+    "example": "Соглашение знаковое для двусторонних отношений",
+    "rule_concept_type_id": 508,
+    "examples": [
+      {"language": "ru", "value": "Стабилизация мирового рынка нефти важна"},
+      {"language": "en", "value": "Stabilisation of the global oil market is important"},
+      {"language": "de", "value": "Stabilisierung des globalen Ölmarktes ist wichtig"},
+      {"language": "fr", "value": "La stabilisation du marché pétrolier mondial est importante"}
+    ]
+  },
+  {
+    "id": 712,
+    "name": "Извлечение тональности",
+    "property_id": 401,
+    "example": "positive",
+    "rule_concept_type_id": 508,
+    "examples": [
+      {"language": "ru", "value": "positive"},
+      {"language": "en", "value": "positive"},
+      {"language": "de", "value": "neutral"},
+      {"language": "es", "value": "positive"},
+      {"language": "fr", "value": "positive"}
+    ]
+  },
+  {
+    "id": 713,
+    "name": "Извлечение темы",
+    "property_id": 402,
+    "example": "энергетическое сотрудничество",
+    "rule_concept_type_id": 508,
+    "examples": [
+      {"language": "ru", "value": "стабилизация рынка нефти"},
+      {"language": "en", "value": "oil market stabilisation"},
+      {"language": "de", "value": "Ölmarktstabilisierung"},
+      {"language": "es", "value": "estabilización del mercado petrolero"},
+      {"language": "fr", "value": "stabilisation du marché pétrolier"}
+    ]
+  }
+]

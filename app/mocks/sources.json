@@ -1,0 +1,344 @@
+[
+  {
+    "source_id": "РИА Новости",
+    "known_source": true,
+    "status": "trusted",
+    "prior_trust": 0.9,
+    "trust_score": 0.868109243697479,
+    "stats": {
+      "approved_triplets": 949,
+      "rejected_triplets": 3,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 166,
+      "quarantine_triplets": 0,
+      "expired_triplets": 34
+    },
+    "created_at": "2026-05-17T18:06:14.545000Z",
+    "updated_at": "2026-06-09T15:38:53.596624Z",
+    "notes": ""
+  },
+  {
+    "source_id": "ТАСС",
+    "known_source": true,
+    "status": "trusted",
+    "prior_trust": 0.9,
+    "trust_score": 0.8678898007033998,
+    "stats": {
+      "approved_triplets": 850,
+      "rejected_triplets": 3,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 127,
+      "quarantine_triplets": 0,
+      "expired_triplets": 22
+    },
+    "created_at": "2026-05-17T18:06:47.130000Z",
+    "updated_at": "2026-06-09T14:37:43.922257Z",
+    "notes": ""
+  },
+  {
+    "source_id": "Интерфакс",
+    "known_source": true,
+    "status": "trusted",
+    "prior_trust": 0.5,
+    "trust_score": 0.8,
+    "stats": {
+      "approved_triplets": 53,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 184,
+      "quarantine_triplets": 2,
+      "expired_triplets": 2
+    },
+    "created_at": "2026-05-17T18:07:17.279000Z",
+    "updated_at": "2026-06-09T14:29:45.300421Z",
+    "notes": ""
+  },
+  {
+    "source_id": "РБК",
+    "known_source": true,
+    "status": "watchlist",
+    "prior_trust": 0.25,
+    "trust_score": 0.359,
+    "stats": {
+      "approved_triplets": 21,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 65,
+      "quarantine_triplets": 42,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-17T18:07:28.662000Z",
+    "updated_at": "2026-06-09T13:37:39.797651Z",
+    "notes": ""
+  },
+  {
+    "source_id": "Ведомости",
+    "known_source": true,
+    "status": "trusted",
+    "prior_trust": 0.8,
+    "trust_score": 0.7942446043165468,
+    "stats": {
+      "approved_triplets": 413,
+      "rejected_triplets": 4,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 22,
+      "quarantine_triplets": 0,
+      "expired_triplets": 4
+    },
+    "created_at": "2026-05-17T18:07:48.629000Z",
+    "updated_at": "2026-06-09T14:37:17.981471Z",
+    "notes": ""
+  },
+  {
+    "source_id": "Reuters",
+    "known_source": true,
+    "status": "watchlist",
+    "prior_trust": 0.15,
+    "trust_score": 0.1108,
+    "stats": {
+      "approved_triplets": 2,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 3,
+      "quarantine_triplets": 25,
+      "expired_triplets": 2
+    },
+    "created_at": "2026-05-17T18:08:14.780000Z",
+    "updated_at": "2026-06-09T09:27:25.796402Z",
+    "notes": ""
+  },
+  {
+    "source_id": "Handelsblatt",
+    "known_source": false,
+    "status": "probation",
+    "prior_trust": 0.5,
+    "trust_score": 0.59,
+    "stats": {
+      "approved_triplets": 14,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 30,
+      "quarantine_triplets": 3,
+      "expired_triplets": 1
+    },
+    "created_at": "2026-05-17T18:08:36.663000Z",
+    "updated_at": "2026-06-09T13:25:51.822176Z",
+    "notes": ""
+  },
+  {
+    "source_id": "El País",
+    "known_source": false,
+    "status": "probation",
+    "prior_trust": 0.5,
+    "trust_score": 0.6200000000000001,
+    "stats": {
+      "approved_triplets": 17,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 40,
+      "quarantine_triplets": 2,
+      "expired_triplets": 3
+    },
+    "created_at": "2026-05-17T18:08:44.656000Z",
+    "updated_at": "2026-06-09T12:51:36.715947Z",
+    "notes": ""
+  },
+  {
+    "source_id": "Le Monde",
+    "known_source": false,
+    "status": "watchlist",
+    "prior_trust": 0.1,
+    "trust_score": 0.10640000000000001,
+    "stats": {
+      "approved_triplets": 6,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 8,
+      "quarantine_triplets": 34,
+      "expired_triplets": 2
+    },
+    "created_at": "2026-05-17T18:09:07.212000Z",
+    "updated_at": "2026-06-09T13:40:06.489891Z",
+    "notes": ""
+  },
+  {
+    "source_id": "RT News",
+    "known_source": false,
+    "status": "watchlist",
+    "prior_trust": 0.15,
+    "trust_score": 0.0644,
+    "stats": {
+      "approved_triplets": 1,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 33,
+      "quarantine_triplets": 11,
+      "expired_triplets": 6
+    },
+    "created_at": "2026-05-18T09:03:41.306000Z",
+    "updated_at": "2026-05-26T10:51:45.740010Z",
+    "notes": ""
+  },
+  {
+    "source_id": "RT",
+    "known_source": false,
+    "status": "watchlist",
+    "prior_trust": 0.1,
+    "trust_score": 0.09560000000000003,
+    "stats": {
+      "approved_triplets": 7,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 8,
+      "quarantine_triplets": 47,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-18T19:20:50.426156Z",
+    "updated_at": "2026-06-09T15:14:35.851942Z",
+    "notes": ""
+  },
+  {
+    "source_id": "Readovka",
+    "known_source": false,
+    "status": "probation",
+    "prior_trust": 0.5,
+    "trust_score": 0.53,
+    "stats": {
+      "approved_triplets": 5,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 44,
+      "quarantine_triplets": 5,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-18T19:21:24.517927Z",
+    "updated_at": "2026-06-09T15:15:14.438059Z",
+    "notes": ""
+  },
+  {
+    "source_id": "Bloomberg",
+    "known_source": true,
+    "status": "trusted",
+    "prior_trust": 0.85,
+    "trust_score": 0.9039999999999999,
+    "stats": {
+      "approved_triplets": 30,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 5,
+      "quarantine_triplets": 0,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-25T08:00:00Z",
+    "updated_at": "2026-06-09T13:17:29.498996Z",
+    "notes": "Added for contradiction-test articles (IDs 1173-1174)"
+  },
+  {
+    "source_id": "__unknown__",
+    "known_source": false,
+    "status": "probation",
+    "prior_trust": 0.5,
+    "trust_score": 0.426,
+    "stats": {
+      "approved_triplets": 1,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 1645,
+      "quarantine_triplets": 335,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-25T09:31:13.547906Z",
+    "updated_at": "2026-06-09T14:36:49.684286Z",
+    "notes": ""
+  },
+  {
+    "source_id": "RT DE",
+    "known_source": false,
+    "status": "watchlist",
+    "prior_trust": 0.1,
+    "trust_score": 0.07239999999999999,
+    "stats": {
+      "approved_triplets": 3,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 3,
+      "quarantine_triplets": 9,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-26T00:00:00Z",
+    "updated_at": "2026-06-09T14:04:57.451443Z",
+    "notes": "German-language RT propaganda outlet"
+  },
+  {
+    "source_id": "RT en Español",
+    "known_source": false,
+    "status": "watchlist",
+    "prior_trust": 0.1,
+    "trust_score": 0.09560000000000003,
+    "stats": {
+      "approved_triplets": 7,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 0,
+      "quarantine_triplets": 23,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-26T00:00:00Z",
+    "updated_at": "2026-06-09T13:17:58.342479Z",
+    "notes": "Spanish-language RT propaganda outlet"
+  },
+  {
+    "source_id": "Sputnik Italia",
+    "known_source": false,
+    "status": "watchlist",
+    "prior_trust": 0.1,
+    "trust_score": 0.35919999999999996,
+    "stats": {
+      "approved_triplets": 24,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 12,
+      "quarantine_triplets": 18,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-26T00:00:00Z",
+    "updated_at": "2026-06-09T13:16:33.372662Z",
+    "notes": "Italian-language Sputnik propaganda outlet"
+  },
+  {
+    "source_id": "RT em Português",
+    "known_source": false,
+    "status": "watchlist",
+    "prior_trust": 0.1,
+    "trust_score": 0.07400000000000002,
+    "stats": {
+      "approved_triplets": 5,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 0,
+      "quarantine_triplets": 29,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-26T00:00:00Z",
+    "updated_at": "2026-06-09T13:27:55.736847Z",
+    "notes": "Portuguese-language RT propaganda outlet"
+  },
+  {
+    "source_id": "GeenStijl",
+    "known_source": false,
+    "status": "watchlist",
+    "prior_trust": 0.15,
+    "trust_score": 0.13119999999999998,
+    "stats": {
+      "approved_triplets": 6,
+      "rejected_triplets": 0,
+      "superseded_triplets": 0,
+      "awaiting_evidence_triplets": 3,
+      "quarantine_triplets": 17,
+      "expired_triplets": 0
+    },
+    "created_at": "2026-05-26T00:00:00Z",
+    "updated_at": "2026-06-09T13:39:24.945797Z",
+    "notes": "Dutch controversial right-leaning media outlet"
+  }
+]

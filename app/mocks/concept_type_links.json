@@ -1,0 +1,65 @@
+[
+  {
+    "id": 200,
+    "name": "Работает в",
+    "alias": "WorksAt",
+    "description": "Связь персоны с организацией-работодателем. Использовать ТОЛЬКО при явном указании на трудоустройство, должность или руководство. НЕ использовать для визитов, посещений мероприятий, встреч или совместного участия в событиях.",
+    "from_concept_type_ids": [10],
+    "to_concept_type_ids": [20],
+    "rule_ids": [601]
+  },
+  {
+    "id": 201,
+    "name": "Возглавляет",
+    "alias": "Leads",
+    "description": "Персона является руководителем организации",
+    "from_concept_type_ids": [10],
+    "to_concept_type_ids": [20],
+    "rule_ids": [602]
+  },
+  {
+    "id": 202,
+    "name": "Подписала договор с",
+    "alias": "SignedContractWith",
+    "description": "Организация заключила договор с другой организацией",
+    "from_concept_type_ids": [20],
+    "to_concept_type_ids": [20],
+    "rule_ids": [603]
+  },
+  {
+    "id": 203,
+    "name": "Расположена в",
+    "alias": "LocatedIn",
+    "description": "Организация имеет штаб-квартиру или офис в локации",
+    "from_concept_type_ids": [20],
+    "to_concept_type_ids": [30],
+    "rule_ids": [604]
+  },
+  {
+    "id": 204,
+    "name": "Представляет",
+    "alias": "Represents",
+    "description": "Политик представляет страну или государственный орган",
+    "from_concept_type_ids": [11],
+    "to_concept_type_ids": [20, 30],
+    "rule_ids": [605]
+  },
+  {
+    "id": 210,
+    "name": "Произнесено",
+    "alias": "MadeBy",
+    "description": "Высказывание сделано определённой персоной (автор)",
+    "from_concept_type_ids": [50],
+    "to_concept_type_ids": [10],
+    "rule_ids": [606]
+  },
+  {
+    "id": 211,
+    "name": "О",
+    "alias": "AboutTopic",
+    "description": "Высказывание касается определённой темы — другого концепта",
+    "from_concept_type_ids": [50],
+    "to_concept_type_ids": [10, 20, 30, 40],
+    "rule_ids": [607]
+  }
+]

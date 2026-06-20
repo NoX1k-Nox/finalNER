@@ -1,0 +1,109 @@
+[
+  {
+    "id": 501,
+    "name": "Правило выявления Персоны",
+    "concept_type_id": 10,
+    "fragment_text": "Герман Греф, председатель правления Сбербанка, заявил…",
+    "rule_detection_id": 1,
+    "rule_property_ids": [701, 702, 703],
+    "examples": [
+      {"language": "ru", "text": "Александр Новак встретился с принцем Абдулазизом бен Сальманом."},
+      {"language": "en", "text": "Alexander Novak met with Prince Abdulaziz bin Salman."},
+      {"language": "de", "text": "Alexander Nowak traf sich mit Prinz Abdulaziz bin Salman."},
+      {"language": "es", "text": "Alexander Novak se reunió con el príncipe Abdulaziz bin Salman."},
+      {"language": "fr", "text": "Alexandre Novak a rencontré le prince Abdulaziz ben Salmane."}
+    ]
+  },
+  {
+    "id": 502,
+    "name": "Правило выявления Политика",
+    "concept_type_id": 11,
+    "fragment_text": "Министр финансов России Антон Силуанов отметил…",
+    "rule_detection_id": 1,
+    "rule_property_ids": [704]
+  },
+  {
+    "id": 503,
+    "name": "Правило выявления Топ-менеджера",
+    "concept_type_id": 12,
+    "fragment_text": "Финансовый директор Тарас Скворцов уточнил…",
+    "rule_detection_id": 1,
+    "rule_property_ids": [705]
+  },
+  {
+    "id": 504,
+    "name": "Правило выявления Организации",
+    "concept_type_id": 20,
+    "fragment_text": "ПАО «Сбербанк», основанный в 1841 году…",
+    "rule_detection_id": 1,
+    "rule_property_ids": [706, 707],
+    "examples": [
+      {"language": "ru", "text": "ОПЕК+ — альянс стран-экспортёров нефти, созданный в 2016 году в Вене."},
+      {"language": "en", "text": "OPEC+ is an alliance of oil-exporting countries, formed in 2016 in Vienna."},
+      {"language": "de", "text": "OPEC+ ist ein Bündnis ölexportierender Länder, gegründet 2016 in Wien."},
+      {"language": "es", "text": "La OPEP+ es una alianza de países exportadores de petróleo, creada en 2016 en Viena."},
+      {"language": "fr", "text": "L'OPEP+ est une alliance de pays exportateurs de pétrole, formée en 2016 à Vienne."}
+    ]
+  },
+  {
+    "id": 505,
+    "name": "Правило выявления Банка",
+    "concept_type_id": 21,
+    "fragment_text": "Банк ВТБ, второй по размеру активов банк России…",
+    "rule_detection_id": 1,
+    "rule_property_ids": [708]
+  },
+  {
+    "id": 506,
+    "name": "Правило выявления Локации",
+    "concept_type_id": 30,
+    "fragment_text": "штаб-квартира которого находится в Санкт-Петербурге…",
+    "rule_detection_id": 1,
+    "rule_property_ids": [709],
+    "examples": [
+      {"language": "ru", "text": "Встреча прошла в Эр-Рияде, столице Саудовской Аравии."},
+      {"language": "en", "text": "The meeting took place in Riyadh, the capital of Saudi Arabia."},
+      {"language": "de", "text": "Das Treffen fand in Riad, der Hauptstadt Saudi-Arabiens, statt."},
+      {"language": "es", "text": "La reunión tuvo lugar en Riad, capital de Arabia Saudita."},
+      {"language": "fr", "text": "La réunion s'est tenue à Riyad, capitale de l'Arabie saoudite."}
+    ]
+  },
+  {
+    "id": 507,
+    "name": "Правило выявления Договора",
+    "concept_type_id": 40,
+    "fragment_text": "Контракт рассчитан на 30 лет…",
+    "rule_detection_id": 1,
+    "rule_property_ids": [710]
+  },
+  {
+    "id": 508,
+    "name": "Правило выявления Высказывания",
+    "concept_type_id": 50,
+    "fragment_text": "Новак подчеркнул важность стабилизации мирового рынка нефти",
+    "rule_detection_id": 1,
+    "rule_property_ids": [711, 712, 713],
+    "examples": [
+      {
+        "language": "ru",
+        "text": "Александр Новак подчеркнул важность стабилизации мирового рынка нефти."
+      },
+      {
+        "language": "en",
+        "text": "Alexander Novak stressed the importance of stabilising the global oil market."
+      },
+      {
+        "language": "de",
+        "text": "Alexander Nowak betonte die Bedeutung der Stabilisierung des globalen Ölmarktes."
+      },
+      {
+        "language": "es",
+        "text": "Alexander Novak destacó la importancia de estabilizar el mercado mundial del petróleo."
+      },
+      {
+        "language": "fr",
+        "text": "Alexandre Novak a souligné l'importance de stabiliser le marché mondial du pétrole."
+      }
+    ]
+  }
+]

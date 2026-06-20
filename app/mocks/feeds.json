@@ -1,0 +1,22 @@
+[
+  {
+    "id": 101,
+    "name": "Российская экономика",
+    "description": "Лента новостей о российской экономике, банках и компаниях",
+    "is_active": true,
+    "default_detection_rule_id": 1,
+    "selected_concept_type_ids": [10, 11, 12, 20, 21, 30],
+    "selected_link_type_ids": [200, 201, 202, 203],
+    "selected_property_ids": [300, 301, 302, 310, 311, 320]
+  },
+  {
+    "id": 102,
+    "name": "Международная политика",
+    "description": "Геополитика, международные отношения, санкции",
+    "is_active": true,
+    "default_detection_rule_id": 2,
+    "selected_concept_type_ids": [10, 11, 20, 30, 40, 50],
+    "selected_link_type_ids": [200, 202, 203, 204, 210, 211],
+    "selected_property_ids": [300, 301, 303, 310, 320, 330, 400, 401, 402]
+  }
+]

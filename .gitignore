@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+outputs/
+llm_cache/
+.uv-cache/

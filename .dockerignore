@@ -1,0 +1,17 @@
+.git
+.env
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+
+# node_modules пересобираются внутри образа
+frontend/node_modules
+frontend/node_modules 2
+
+# не нужно в образе бекенда
+outputs
+logs
+*.docx
+*.pptx
